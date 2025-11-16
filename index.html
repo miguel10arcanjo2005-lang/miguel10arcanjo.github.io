@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,14 +11,44 @@
 
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header class="header">
+        <nav class="header__nav">
+            <ul class="menu menu--principal">
+                <li class="menu__item">
+                    <a class="menu__link active" href="#home">
+                        <span class="menu__text">Home</span>
+                    </a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="#projetos">
+                        <span class="menu__text">Projetos</span>
+                    </a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="#sobre">
+                        <span class="menu__text">Sobre</span>
+                    </a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="#contato">
+                        <span class="menu__text">Contato</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
         <div class="header__brand">
+            <img class="brand__logo" id="logoTheme" src="./assets/images/logo2.png" alt="Logo2">
         </div>
-        <i id="toggleTheme" class="bi bi-sun"></i>
+        <div>
+            <i id="toggleTheme" class="bi bi-sun"></i>
+        </div>
     </header>
-    <nav>
+    <nav class="nav--mobile">
         <ul class="menu menu--mobile">
             <li class="menu__item">
                 <a class="menu__link active" href="#home">
@@ -46,5 +76,229 @@
             </li>
         </ul>
     </nav>
+
+    <main id="home">
+        <div class="main__content1">
+            <h1><b>Soluções Criativas &</b> Desenvolvimento Front-end</h1>
+            <p>Meu nome é Miguel Arcanjo, estou estudando Front-end (HTML, CSS e JavaScript)</p>
+            <ul>
+                <li>
+                    <a class="menu__link" href="https://github.com/miguel10arcanjo2005-lang" target="_blank">
+                        <i class="menu__icon bi bi-github"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <section id="projetos" class="projects">
+            <h2>Projetos</h2>
+            <div class="projects__container">
+                <div class="projects__card">
+                    <img class="card__cover" src="./assets/images/dante-vs-vergil.jpg" alt="Dante Vs Vergil">
+                    <div class="card__body">
+                        <h3 class="card__title">Jogo Detona Ralph</h3>
+                        <p class="card__description">Um dos desafios que mais gostei da DIO, apenas alterei o tema, colocando de Devil May Cry, um jogo de 2001, do estilo Hack and Slash.</p>
+                        <ul class="card__list">
+                            <li class="card__item">HTML</li>
+                            <li class="card__item">CSS</li>
+                            <li class="card__item">JavaScript</li>
+                        </ul>
+                        <div class="card__buttons">
+                            <a href="https://miguel10arcanjo2005-lang.github.io/jogo-detona-ralph/" target="_blank">
+                                <button class="btn btn--primary">
+                                    <span>Prévia</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </button>
+                            </a>
+                            <a href="https://github.com/miguel10arcanjo2005-lang/jogo-detona-ralph" target="_blank">
+                                <button class="btn">
+                                    <span>Repositório</span>
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects__card">
+                    <img class="card__cover" src="./assets/images/yugi-oh.jpg" alt="Yugi-Oh">
+                    <div class="card__body">
+                        <h3 class="card__title">Jogo Yugi-Oh</h3>
+                        <p class="card__description">Mais um incrivel da DIO. É um jogo de cartas (Pedra, Papel e Tesoura), projeto top demais de um anime que marcou a infância de várias crianças.</p>
+                        <ul class="card__list">
+                            <li class="card__item">HTML</li>
+                            <li class="card__item">CSS</li>
+                            <li class="card__item">JavaScript</li>
+                        </ul>
+                        <div class="card__buttons">
+                            <a href="https://miguel10arcanjo2005-lang.github.io/desafio-game-yugi-oh/" target="_blank">
+                                <button class="btn btn--primary">
+                                    <span>Prévia</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </button>
+                            </a>
+                            <a href="https://github.com/miguel10arcanjo2005-lang/desafio-game-yugi-oh" target="_blank">
+                                <button class="btn">
+                                    <span>Repositório</span>
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects__card">
+                    <img class="card__cover" src="./assets/images/piano.jpg" alt="Piano">
+                    <div class="card__body">
+                        <h3 class="card__title">Simulador de Piano</h3>
+                        <p class="card__description">Como um amante da música, não poderia deixar de fora esse desafio maravilhoso da DIO.</p>
+                        <ul class="card__list">
+                            <li class="card__item">HTML</li>
+                            <li class="card__item">CSS</li>
+                            <li class="card__item">JavaScript</li>
+                        </ul>
+                        <div class="card__buttons">
+                            <a href="https://miguel10arcanjo2005-lang.github.io/piano-simulator/" target="_blank">
+                                <button class="btn btn--primary">
+                                    <span>Prévia</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </button>
+                            </a>
+                            <a href="https://github.com/miguel10arcanjo2005-lang/piano-simulator" target="_blank">
+                                <button class="btn">
+                                    <span>Repositório</span>
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://github.com/miguel10arcanjo2005-lang?tab=repositories" target="_blank">
+                <button class="btn btn--primary">
+                    <span>Ver Todos os Projetos</span>
+                    <i class="bi bi-arrow-up-right"></i>
+                </button>
+            </a>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="about__content1">
+                <img class="about__photo" src="assets/images/minha-foto.jpg" alt="">
+                <div class="about__description">
+                    <h2>Sobre mim</h2>
+                    <p>Miguel Arcanjo. Gosto muito desse mundo de tecnologia e sei que isso pode agregar muito no meu futuro, meu primeiro "Hello World" foi com 20 anos quando tive contato com HTML, CSS e um pouco de JavaScript. Atualmente terminei um curso da DIO: Bootcamp Front-end.
+                    </p>  
+                    <div class="about__icons">
+                        <i class="bi bi-translate"></i>
+                        <span>Inglês: Básico</span>
+                    </div>
+                    <div class="description__buttons">
+                        <a href="https://www.instagram.com/_miguelcostaj" target="_blank">
+                            <button class="btn btn--primary">
+                                <span>Conecte-se Comigo</span>
+                                <i class="bi bi-arrow-up-right"></i>
+                            </button> 
+                        </a>
+                        <a href="">
+                            <button class="btn">
+                                <span>Currículo</span>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="about__content2">
+                <div class="col1">
+                    <div class="row1">
+                        <h3>Formação</h3>
+                        <h4>Ensino Médio</h4>
+                        <span>2023</span>
+                        <div class="about__icons">
+                            <i class="bi bi-bank"></i>
+                            <span>Colégio Democrático Professor Edgard Santos (CDEPES)</span>
+                        </div>
+                        <div class="about__icons">
+                            <i class="bi bi-mortarboard"></i>
+                            <span>-</span>
+                        </div>
+                    </div>
+                    <div class="row2">
+                        <h3>Experiências</h3>
+                        <h4>Nenhuma</h4>
+                        <span></span>
+                        <span>
+                        </span>
+                        <ul class="about__list">
+                            <li class="about__item">-</li>
+                            <li class="about__item">-</li>
+                            <li class="about__item">-</li>
+                        </ul>
+                    </div>
+                </div>
+            <div class="col2">
+                <h3>Cursos</h3>
+                <div id="accordion">
+                <div class="accordion__item active">
+                    <button class="accordion__header start">
+                        <span>Versionamento de Código com Git e GitHub</span>
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    <div class="accordion__body">
+                        <p>
+                          Digital Innovation One. Fev 2023. 2h.
+                        </p>
+                        <p>
+                          O que é versionamento de código, Git e GitHub. Como instalar e configurar o Git em diferentes sistemas 
+                          operacionais e como autenticar via Token e SSH. Como manusear repositórios, indo desde a criação e clonagem 
+                          até o gerenciamento de branches, passando por todas as etapas de salvar, desfazer e sincronizar alterações 
+                          com o repositório remoto. 
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion__item">
+                    <button class="accordion__header">
+                        <span>Contribuindo em um Projeto Open Source no GitHub</span>
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    <div class="accordion__body">
+                        <p>
+                          Digital Innovation One. Fev 2023. 1h.
+                        </p>
+                        <p>
+                          Lab prático sobre colaboração em projetos de código aberto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <h2>Contate-me</h2>
+            <p>Estou disponível para serviços e novas conexões. Contate-me via 
+              e-mail e conecte-se comigo através das minhas redes sociais.
+            </p>
+            <ul class="menu menu--social">
+                <li>
+                    <a class="menu__link" href="https://github.com/miguel10arcanjo2005-lang" target="_blank">
+                        <i class="menu__icon bi bi-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="menu__link" href="https://www.instagram.com/_miguelcostaj" target="_blank">
+                        <i class="menu__icon bi bi-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="#">
+              <button class="btn btn--primary">
+                <span class="email">miguel10arcanjo2005@gmail.com</span>
+              </button>  
+            </a>
+        </section>
+    </main>
+    <footer>
+        <p>
+            © 2025. Todos os Direitos Reservados. Miguel Arcanjo. Desenvolvido por <a href="https://github.com/miguel10arcanjo2005-lang" target="_blank">Miguel Arcanjo Costa de Jesus</a>.
+        </p>
+    </footer>
+    <script src="./js/scripts.js"></script>
 </body>
 </html>
